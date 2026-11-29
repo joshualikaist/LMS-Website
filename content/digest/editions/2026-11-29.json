@@ -1,0 +1,347 @@
+{
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T08:00:09.597Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:tinysfo-com",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 449,
+      "scoreLabel": "pts",
+      "author": "eiiot",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:emailfa-st-blog-gmail-send-as-ending-cloudflare-email-routing",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 397,
+      "scoreLabel": "pts",
+      "author": "tombakerbuilds",
+      "publishedAt": "2026-11-28T20:07:37.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:blog-jsbarretto-com-post-understanding",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 331,
+      "scoreLabel": "pts",
+      "author": "notfried",
+      "publishedAt": "2026-11-28T21:41:36.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:github-com-pocketbase-pocketbase-issues-7872",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 297,
+      "scoreLabel": "pts",
+      "author": "p2detar",
+      "publishedAt": "2026-11-28T22:12:15.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-attentionshoppers-net",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 233,
+      "scoreLabel": "pts",
+      "author": "ChrisArchitect",
+      "publishedAt": "2026-11-29T02:24:23.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-11-25-nx-s1-6048524-what-to-know-before-using-ai-agents-for-bla",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "What to know before using AI agents for Black Friday shopping",
+      "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
+      "summary": "59% of U.S. shoppers plan to use AI for holiday shopping this weekend, according to the National Retail Federation",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Stephan Bisaha",
+      "publishedAt": "2026-11-25T13:51:56.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-11-28-nx-s1-6056410-united-fidelity-bank-failure-first-citizens",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "comment": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Chandelis Duster",
+      "publishedAt": "2026-11-29T02:03:19.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-business-2026-nov-28-french-succession-bernard-arnault-lvmh",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+      "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+      "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world…",
+      "comment": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over wh…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Angelique Chrisafis in Paris",
+      "publishedAt": "2026-11-28T05:00:30.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-11-27-black-friday-2026-inflation-value-deals-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
+      "comment": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-27T22:00:57.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-global-2026-nov-27-amazon-sale-deals-deceive-customers-black",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Amazon’s sale deals deceive customers, thinktank alleges",
+      "url": "https://www.theguardian.com/global/2026/nov/27/amazon-sale-deals-deceive-customers-black-friday-cyber-monday",
+      "summary": "Two-thirds of Black Friday and Cyber Monday sale products were priced the same or lower in previous months Groundwork Collaborative finds, a claim Amazon disputes An Apple Watch o…",
+      "comment": "Two-thirds of Black Friday and Cyber Monday sale products were priced the same or lower in previous months Gr…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Gaya Gupta",
+      "publishedAt": "2026-11-27T14:00:12.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "uxcollective:uxdesign-cc-things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185-source-rss",
+      "lane": "design",
+      "source": "UX Collective",
+      "sourceId": "uxcollective",
+      "title": "Things you’re not supposed to say on LinkedIn",
+      "url": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
+      "summary": "What happens to how people write about work when readers can hire (or fire) them? Continue reading on UX Collective »",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Rita Kind-Envy",
+      "publishedAt": "2026-11-25T22:34:52.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-making-immersive-llm-chat-experiences-more-accessib",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Making Immersive LLM Chat Experiences More Accessible",
+      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+      "summary": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on h…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Eric Bailey)",
+      "publishedAt": "2026-11-05T13:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-online-smashingconf-ai-2027",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet AI 2027 Conference (Dec 1)",
+      "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+      "summary": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
+      "publishedAt": "2026-11-17T12:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-agent-harness-utm-source-rss-amp-utm-medium-feed-amp-ut",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Agent Harness: Definition",
+      "url": "https://www.nngroup.com/articles/agent-harness/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "An agent harness manages a software loop between an AI model and its tools. Its context, permissions, and limits shape what users can do.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Caleb Sponheim",
+      "publishedAt": "2026-11-06T18:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-nexu-io-opengame",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a ful…",
+      "comment": "Watch — matches agent.",
+      "score": 3120,
+      "scoreLabel": "stars",
+      "author": "nexu-io",
+      "publishedAt": "2026-11-25T10:35:45Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-aws-builders-i-put-a-ghost-on-kiros-approve-button-50l0",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "I put a ghost on Kiro's Approve button",
+      "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
+      "summary": "Practicing the moment you approve an AI agent's command, on the real Kiro approval screen. Built for Kiroween 2026.",
+      "comment": "Watch — matches agent.",
+      "score": 9,
+      "scoreLabel": "rxn",
+      "author": "Yuki Ogawa",
+      "publishedAt": "2026-11-28T14:41:02Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-damcosset-can-ai-agents-maintain-our-software-architecture-documentation-",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "Can AI agents maintain our software architecture documentation?",
+      "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+      "summary": "Introduction With the advent of AI, documentation has taken a more important place than...",
+      "comment": "Watch — matches agent.",
+      "score": 4,
+      "scoreLabel": "rxn",
+      "author": "Damien Cosset",
+      "publishedAt": "2026-11-28T19:36:20Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-training-swarms",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-allenai-where-scientists-draw-the-line-on-ai-agents",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "Where scientists draw the line on AI agents",
+      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-25T18:52:55.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "css-tricks",
+      "error": "415 Unsupported Media Type for https://css-tricks.com/feed/"
+    },
+    {
+      "sourceId": "arxiv-cs-ro",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-lg",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-ai",
+      "error": "no items"
+    }
+  ]
+}
