@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-01",
+  "fetchedAt": "2026-11-30T16:33:50.860Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:www-reddit-com-r-claudecode-comments-1y73h5x-claude-isnt-just-refusing-ml-work-a",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 676,
+      "scoreLabel": "pts",
+      "author": "nvmdbljstm",
+      "publishedAt": "2026-11-30T12:09:28.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:github-com-quixiai-nvdriver",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 291,
+      "scoreLabel": "pts",
+      "author": "rreyes1979",
+      "publishedAt": "2026-11-30T12:24:47.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:weights-as-code-pages-dev",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 281,
+      "scoreLabel": "pts",
+      "author": "umjunsik132",
+      "publishedAt": "2026-11-30T13:00:19.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:rtfeldman-com-roc-0-1-0",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 251,
+      "scoreLabel": "pts",
+      "author": "DrDeadCrash",
+      "publishedAt": "2026-11-30T12:15:41.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "lobsters:xetera-dev-article-post-quantum-crypto-is-breaking-gov-censors",
+      "lane": "trend",
+      "source": "Lobsters",
+      "sourceId": "lobsters",
+      "title": "Post-quantum cryptography is breaking government censors",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "summary": null,
+      "comment": "From Lobsters.",
+      "score": 127,
+      "scoreLabel": "pts",
+      "author": "xetera",
+      "publishedAt": "2026-11-29T11:12:33.642-06:00",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cvrlg20ynn38o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Some Scots in higher council tax bands to get £100 energy payment",
+      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-30T16:04:08.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-11-25-nx-s1-6048524-what-to-know-before-using-ai-agents-for-bla",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "What to know before using AI agents for Black Friday shopping",
+      "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
+      "summary": "59% of U.S. shoppers plan to use AI for holiday shopping this weekend, according to the National Retail Federation",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Stephan Bisaha",
+      "publishedAt": "2026-11-25T13:51:56.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-business-live-2026-nov-30-stock-markets-worst-month-since-ma",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
+      "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+      "summary": "Rolling coverage of the latest economic and financial news Now here’s a thing, Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudu…",
+      "comment": "Rolling coverage of the latest economic and financial news Now here’s a thing, Scottish Mortgage, the FTSE-10…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Graeme Wearden",
+      "publishedAt": "2026-11-30T16:13:36.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cmy0ey401g65o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+      "comment": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response w…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-30T15:40:24.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cm4gnp924ed8o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "comment": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-30T15:11:54.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-making-immersive-llm-chat-experiences-more-accessib",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Making Immersive LLM Chat Experiences More Accessible",
+      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+      "summary": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on h…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Eric Bailey)",
+      "publishedAt": "2026-11-05T13:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-online-smashingconf-ai-2027",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet AI 2027 Conference (Dec 1)",
+      "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+      "summary": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
+      "publishedAt": "2026-11-17T12:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-agent-harness-utm-source-rss-amp-utm-medium-feed-amp-ut",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Agent Harness: Definition",
+      "url": "https://www.nngroup.com/articles/agent-harness/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "An agent harness manages a software loop between an AI model and its tools. Its context, permissions, and limits shape what users can do.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Caleb Sponheim",
+      "publishedAt": "2026-11-06T18:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-timeline-scope-multiple-carousels",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+      "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+      "summary": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because the…",
+      "comment": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animat…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Preethi",
+      "publishedAt": "2026-11-30T14:51:09.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2611-35073",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+      "url": "https://arxiv.org/abs/2611.35073",
+      "summary": "arXiv:2611.35073v1 Announce Type: new Abstract: In lower-limb exoskeletons, human movement variability can cause a wearer-robot timing mismatch that increases ground impact at ini…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Daeho Lee, Jeongsu Park, Hyunjin Choi, Kyoungchul Kong",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2611-35243",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Time-Optimal Cooperative Manipulation of Heavy Objects with Dual-Arm Robots",
+      "url": "https://arxiv.org/abs/2611.35243",
+      "summary": "arXiv:2611.35243v1 Announce Type: new Abstract: Cooperative dual-arm manipulation enables robots to handle heavy objects beyond individual arm capacities, but time-optimal motion…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Maximilian Dio, Knut Graichen, Andreas Voelz",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-nexu-io-opengame",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "comment": "Watch — matches agent.",
+      "score": 4038,
+      "scoreLabel": "stars",
+      "author": "nexu-io",
+      "publishedAt": "2026-11-25T10:35:45Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-sylwia-lask-everyone-can-code-now-8-tips-for-becoming-a-senior-developer-",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+      "summary": "There's a lot of talk about how AI is changing the job market and how coding agents can now do things...",
+      "comment": "Watch — matches agent.",
+      "score": 78,
+      "scoreLabel": "rxn",
+      "author": "Sylwia Laskowska",
+      "publishedAt": "2026-11-30T08:33:45Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-gde-a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-a",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
+      "summary": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp…",
+      "comment": "Watch — matches agent.",
+      "score": 11,
+      "scoreLabel": "rxn",
+      "author": "xbill",
+      "publishedAt": "2026-11-29T23:45:29Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": []
+}
