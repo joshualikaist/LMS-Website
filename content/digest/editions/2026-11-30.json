@@ -1,0 +1,330 @@
+{
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T09:08:42.211Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:bencane-com-posts-2026-11-25-failover-often",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 401,
+      "scoreLabel": "pts",
+      "author": "madflojo",
+      "publishedAt": "2026-11-29T17:02:54.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-joshuawolk-com-writing-claude-and-i-found-a-dwarf-planet-candidate",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 347,
+      "scoreLabel": "pts",
+      "author": "nhatcher",
+      "publishedAt": "2026-11-29T23:39:37.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:radar-cloudflare-com-post-quantum",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 252,
+      "scoreLabel": "pts",
+      "author": "mfiguiere",
+      "publishedAt": "2026-11-29T23:31:48.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-expressvpn-com-research-2billion-credentials-exposed",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 241,
+      "scoreLabel": "pts",
+      "author": "basilgohar",
+      "publishedAt": "2026-11-29T17:26:09.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:health-clevelandclinic-org-ozempic-babies",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 204,
+      "scoreLabel": "pts",
+      "author": "illidan1000",
+      "publishedAt": "2026-11-29T23:42:42.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-11-25-nx-s1-6048524-what-to-know-before-using-ai-agents-for-bla",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "What to know before using AI agents for Black Friday shopping",
+      "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
+      "summary": "59% of U.S. shoppers plan to use AI for holiday shopping this weekend, according to the National Retail Federation",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Stephan Bisaha",
+      "publishedAt": "2026-11-25T13:51:56.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cm4gnp924ed8o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "comment": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-30T09:07:25.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cm9d75xx5x33o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "comment": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-30T06:07:45.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c6174w90yr4eo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "comment": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-30T06:02:15.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-crgqx4dl0xqvo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "comment": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundatio…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-11-30T00:02:13.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "uxcollective:uxdesign-cc-things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185-source-rss",
+      "lane": "design",
+      "source": "UX Collective",
+      "sourceId": "uxcollective",
+      "title": "Things you’re not supposed to say on LinkedIn",
+      "url": "https://uxdesign.cc/things-youre-not-supposed-to-say-on-linkedin-a9c2ec2a0185?source=rss----138adf9c44c---4",
+      "summary": "What happens to how people write about work when readers can hire (or fire) them? Continue reading on UX Collective »",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Rita Kind-Envy",
+      "publishedAt": "2026-11-25T22:34:52.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-making-immersive-llm-chat-experiences-more-accessib",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Making Immersive LLM Chat Experiences More Accessible",
+      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+      "summary": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on h…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Eric Bailey)",
+      "publishedAt": "2026-11-05T13:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-online-smashingconf-ai-2027",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet AI 2027 Conference (Dec 1)",
+      "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+      "summary": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
+      "publishedAt": "2026-11-17T12:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-agent-harness-utm-source-rss-amp-utm-medium-feed-amp-ut",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Agent Harness: Definition",
+      "url": "https://www.nngroup.com/articles/agent-harness/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "An agent harness manages a software loop between an AI model and its tools. Its context, permissions, and limits shape what users can do.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Caleb Sponheim",
+      "publishedAt": "2026-11-06T18:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2611-35073",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+      "url": "https://arxiv.org/abs/2611.35073",
+      "summary": "arXiv:2611.35073v1 Announce Type: new Abstract: In lower-limb exoskeletons, human movement variability can cause a wearer-robot timing mismatch that increases ground impact at ini…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Daeho Lee, Jeongsu Park, Hyunjin Choi, Kyoungchul Kong",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2611-35243",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Time-Optimal Cooperative Manipulation of Heavy Objects with Dual-Arm Robots",
+      "url": "https://arxiv.org/abs/2611.35243",
+      "summary": "arXiv:2611.35243v1 Announce Type: new Abstract: Cooperative dual-arm manipulation enables robots to handle heavy objects beyond individual arm capacities, but time-optimal motion…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Maximilian Dio, Knut Graichen, Andreas Voelz",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-nexu-io-opengame",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…",
+      "comment": "Watch — matches agent.",
+      "score": 3891,
+      "scoreLabel": "stars",
+      "author": "nexu-io",
+      "publishedAt": "2026-11-25T10:35:45Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-gde-a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
+      "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k",
+      "summary": "The agent finds the right tool. Chrome shows a registration. The application still returns...",
+      "comment": "Watch — matches agent.",
+      "score": 14,
+      "scoreLabel": "rxn",
+      "author": "Raju Dandigam",
+      "publishedAt": "2026-11-29T15:10:00Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-gde-a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-a",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
+      "summary": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp…",
+      "comment": "Watch — matches agent.",
+      "score": 8,
+      "scoreLabel": "rxn",
+      "author": "xbill",
+      "publishedAt": "2026-11-29T23:45:29Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": []
+}
