@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-02",
+  "fetchedAt": "2026-12-01T16:43:59.572Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:draftmux-raine-dev",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 137,
+      "scoreLabel": "pts",
+      "author": "rane",
+      "publishedAt": "2026-12-01T11:29:50.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:cirg-org-statements-1",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 760,
+      "scoreLabel": "pts",
+      "author": "nwcs",
+      "publishedAt": "2026-11-30T22:55:32.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-mediaplaynews-com-the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-disc",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 607,
+      "scoreLabel": "pts",
+      "author": "kartik147",
+      "publishedAt": "2026-11-30T22:58:26.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:adventofcode-com-2026",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 455,
+      "scoreLabel": "pts",
+      "author": "meffmadd",
+      "publishedAt": "2026-12-01T13:47:57.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:lucumr-pocoo-org-2026-11-28-bob",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 392,
+      "scoreLabel": "pts",
+      "author": "BerislavLopac",
+      "publishedAt": "2026-12-01T08:46:34.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-01-sara-brenner-acting-fda-commissioner-rkf-jr-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+      "url": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+      "summary": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-01T16:30:18.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-world-2026-dec-01-christine-lagarde-chair-wef-world-economic",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Christine Lagarde set to be named as chair of Davos organiser WEF",
+      "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
+      "summary": "World Economic Forum board likely to back appointment of outgoing European Central Bank president, says report Business live – latest updates Christine Lagarde is poised to be app…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Heather Stewart",
+      "publishedAt": "2026-12-01T11:01:57.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cj5y12ge4rd3o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+      "comment": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-01T16:39:34.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-technology-2026-dec-01-jensen-huang-house-questioning-over-c",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+      "summary": "After revelations of his affair with former Megaspeed CEO Alice Huang, concerns that the chips Nvidia designs may have been intercepted by China US politics – live updates Jensen…",
+      "comment": "After revelations of his affair with former Megaspeed CEO Alice Huang, concerns that the chips Nvidia designs…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Dara Kerr",
+      "publishedAt": "2026-12-01T16:31:35.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c5kg7drm3gv0o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+      "comment": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-01T16:28:02.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-making-immersive-llm-chat-experiences-more-accessib",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Making Immersive LLM Chat Experiences More Accessible",
+      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+      "summary": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on h…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Eric Bailey)",
+      "publishedAt": "2026-11-05T13:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-online-smashingconf-ai-2027",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet AI 2027 Conference (Dec 1)",
+      "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+      "summary": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
+      "publishedAt": "2026-11-17T12:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-01",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Agenti-quette",
+      "url": "https://heydesigner.com/2026-12-01/",
+      "summary": "What I check before shipping AI-generated UI, Brand as infrastructure, Designing view transitions.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-01T11:04:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-agent-harness-utm-source-rss-amp-utm-medium-feed-amp-ut",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Agent Harness: Definition",
+      "url": "https://www.nngroup.com/articles/agent-harness/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "An agent harness manages a software loop between an AI model and its tools. Its context, permissions, and limits shape what users can do.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Caleb Sponheim",
+      "publishedAt": "2026-11-06T18:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg:arxiv-org-abs-2611-37967",
+      "lane": "tech",
+      "source": "arXiv · cs.LG",
+      "sourceId": "arxiv-cs-lg",
+      "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
+      "url": "https://arxiv.org/abs/2611.37967",
+      "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the age…",
+      "comment": "Watch — matches robot, reinforcement.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Wesley Wong",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "reinforcement"
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg:arxiv-org-abs-2611-37963",
+      "lane": "tech",
+      "source": "arXiv · cs.LG",
+      "sourceId": "arxiv-cs-lg",
+      "title": "UAVCAN-Graph: Temporal Graph Construction and Residual GNN for Multi-Class Attack Detection in UAV Systems",
+      "url": "https://arxiv.org/abs/2611.37963",
+      "summary": "arXiv:2611.37963v1 Announce Type: new Abstract: Unmanned Aerial Vehicles (UAVs) rely on Controller Area Network (CAN) bus communication governed by the UAVCAN protocol for real-ti…",
+      "comment": "Watch — matches uav.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Md Farhan Shahriyar, Muhammad Naeem Tabassam, Shujahat Anwar, Muhammad Shahroz Khalid, S M Shahriar Rahman",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "interestHits": [
+        "uav"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2611-37973",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention",
+      "url": "https://arxiv.org/abs/2611.37973",
+      "summary": "arXiv:2611.37973v1 Announce Type: new Abstract: In the work, the real-time fraud prevention was considered in the study, and the humanoid robot acts as an operator to answer the V…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Chen-jun Liu, Bo-wei Hsu, Yi-cheng Liu, Guan-ru Lai, An-Te Tsai, Lyn Chao-ling Chen",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2611-38172",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Focus4Dex: Action-Guided Visual Information Selection and Utilization for Dexterous Manipulation",
+      "url": "https://arxiv.org/abs/2611.38172",
+      "summary": "arXiv:2611.38172v1 Announce Type: new Abstract: Recent progress in robotic hardware and foundation models has enabled sophisticated dexterous skills, including tool use and deform…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Wensi Huang, Yangkun Zhu, Tutian Tang, Wanli Xing, Xingyu Ji, Yang Li, Feng Zhao, Kaifeng Zhang, Qiaojun Yu, Weinan Zhang",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2611-38137",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM",
+      "url": "https://arxiv.org/abs/2611.38137",
+      "summary": "arXiv:2611.38137v1 Announce Type: new Abstract: Signed distance fields (SDFs) provide continuous representations for dense geometric mapping, but in conventional tracking and fusi…",
+      "comment": "Watch — matches lidar.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Yingyu Wang, Tiancheng Li, Lan Wu, Liang Zhao, Shoudong Huang",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "interestHits": [
+        "lidar"
+      ]
+    }
+  ],
+  "failures": []
+}
