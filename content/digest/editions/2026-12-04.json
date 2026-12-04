@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T01:32:35.624Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "techcrunch:techcrunch-com-2026-12-03-trump-backs-congressional-investigation-into-nvidia-ce",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administra…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Lucas Ropek",
+      "publishedAt": "2026-12-03T22:46:02.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "hn:openeurollm-eu-blog-prelude-announcement",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 807,
+      "scoreLabel": "pts",
+      "author": "magru",
+      "publishedAt": "2026-12-03T17:32:51.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:blog-cloudflare-com-project-quantum-leap",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 755,
+      "scoreLabel": "pts",
+      "author": "jupenur",
+      "publishedAt": "2026-12-03T12:26:38.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-superlogical-com-updates-rex-available-to-everyone",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 622,
+      "scoreLabel": "pts",
+      "author": "kylebarron",
+      "publishedAt": "2026-12-03T17:20:53.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:sebastianraschka-com-blog-2026-how-far-behind-are-open-weight-models-html",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 504,
+      "scoreLabel": "pts",
+      "author": "ModelForge",
+      "publishedAt": "2026-12-03T16:22:57.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cr20vzlgq2z5o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-03T17:49:22.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-03-foundation-mike-leblanc-loan-dispute-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-04T00:16:13.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-ckpdwyxg0nn7o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-03T18:53:03.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cwn70dlxn31vo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Why people see totally different social media comments",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "comment": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-04T00:14:54.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c8e39xwq0q35o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "comment": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-04T00:09:49.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-making-immersive-llm-chat-experiences-more-accessib",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Making Immersive LLM Chat Experiences More Accessible",
+      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+      "summary": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on h…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Eric Bailey)",
+      "publishedAt": "2026-11-05T13:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-03",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Designers in the repo",
+      "url": "https://heydesigner.com/2026-12-03/",
+      "summary": "What makes a great early stage designer (video), Process Journal, A design system AI can build from.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-03T07:07:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-online-smashingconf-ai-2027",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet AI 2027 Conference (Dec 1)",
+      "url": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
+      "summary": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
+      "publishedAt": "2026-11-17T12:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-01",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Agenti-quette",
+      "url": "https://heydesigner.com/2026-12-01/",
+      "summary": "What I check before shipping AI-generated UI, Brand as infrastructure, Designing view transitions.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-01T11:04:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-02807",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "RACE: Real-Time Adaptive Camera Calibration via Control Theory",
+      "url": "https://arxiv.org/abs/2612.02807",
+      "summary": "arXiv:2612.02807v1 Announce Type: new Abstract: Accurate camera intrinsics are fundamental to embodied perception systems, including autonomous robots, AR platforms, localization,…",
+      "comment": "Watch — matches robot, perception, embodied.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Hemant Kumar, Kaustubh Joshi, Nikhil Chopra",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "perception",
+        "embodied"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-02557",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.02557",
+      "summary": "arXiv:2612.02557v1 Announce Type: new Abstract: We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both…",
+      "comment": "Watch — matches robot, reinforcement, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kehan Li, Kun Xiang, Zesen Cheng, Pengchong Qiao, Minghao Zhu, Bohan Hou, Xin Li, Minghua Zeng, Siteng Huang, Yaxi Zhao, Xu Wang, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "reinforcement",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-02664",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies",
+      "url": "https://arxiv.org/abs/2612.02664",
+      "summary": "arXiv:2612.02664v1 Announce Type: new Abstract: Runtime failure alarms for generative robot policies are often evaluated separately from the decisions they support. We audit train…",
+      "comment": "Watch — matches robot, ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Rui Zhu, Gaoyuan Du, Ivy Liang, Ruixuan Liu, Jian Cui, Xurui Li, Chen Xiong, Zihao Wang, Chenchao Zhao, Yuchu Liu, Haixu Tang",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "ppo"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai:arxiv-org-abs-2612-02533",
+      "lane": "tech",
+      "source": "arXiv · cs.AI",
+      "sourceId": "arxiv-cs-ai",
+      "title": "A possible path towards intelligence",
+      "url": "https://arxiv.org/abs/2612.02533",
+      "summary": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open ques…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Carlo A. Trugenberger, Tobias Hartung, M. Cristina Diamantini, Karl Jansen",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-02469",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "How would you like intelligence in your robots? Interdisciplinary perspectives on intelligent machines - Proceedings",
+      "url": "https://arxiv.org/abs/2612.02469",
+      "summary": "arXiv:2612.02469v1 Announce Type: new Abstract: What does it mean for a robot to be intelligent? This workshop strives to answer this question from different perspectives. Althoug…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Simona Casini, Giulio Pisaneschi, Andrea Caiti",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    }
+  ],
+  "failures": []
+}
