@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-05T08:32:22.083Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "techcrunch:techcrunch-com-2026-12-04-jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bi",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Russell Brandom",
+      "publishedAt": "2026-12-04T18:52:15.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "hn:an-dywa-ng-ecc-html",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 875,
+      "scoreLabel": "pts",
+      "author": "cbeuw",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:echo-ls-dots-cwc",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 526,
+      "scoreLabel": "pts",
+      "author": "maplet",
+      "publishedAt": "2026-12-05T00:32:42.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:sethmlarson-dev-how-to-find-and-upgrade-256-bit-curve-keys",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 236,
+      "scoreLabel": "pts",
+      "author": "lumpa",
+      "publishedAt": "2026-12-04T22:28:51.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:github-com-openai-math-blob-main-preprints-exotic-four-spheres-detected-by-khova",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 184,
+      "scoreLabel": "pts",
+      "author": "xhevahir",
+      "publishedAt": "2026-12-05T01:56:13.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-03-foundation-mike-leblanc-loan-dispute-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-04T02:13:48.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-04-nx-s1-6037745-ai-agents-chatbots-muse-shopping",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Stephan Bisaha",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cm4gn0k3yl1do-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "comment": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-05T02:34:15.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-technology-2026-dec-04-nvidia-delays-filing-quarterly-report",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+      "summary": "AI chipmaker’s shares fall 2% in extended trading following 8% decline during market hours Nvidia said on Friday that it would delay filing its quarterly report with the US securi…",
+      "comment": "AI chipmaker’s shares fall 2% in extended trading following 8% decline during market hours Nvidia said on Fri…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Reuters",
+      "publishedAt": "2026-12-04T22:58:14.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cqgm340l8x41o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "comment": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US m…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-04T21:14:42.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-making-immersive-llm-chat-experiences-more-accessib",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Making Immersive LLM Chat Experiences More Accessible",
+      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+      "summary": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on h…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Eric Bailey)",
+      "publishedAt": "2026-11-05T13:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-design-systems-101-utm-source-rss-amp-utm-medium-feed-a",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Design Systems 101",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Therese Fessenden",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "uxcollective:uxdesign-cc-the-people-who-hold-design-systems-together-5cca9f694111-source-rss-",
+      "lane": "design",
+      "source": "UX Collective",
+      "sourceId": "uxcollective",
+      "title": "The people who hold design systems together",
+      "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+      "summary": "A discussion of the role of “glue people” in design systems Continue reading on UX Collective »",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Chris R Becker",
+      "publishedAt": "2026-12-04T12:18:47.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-03",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Designers in the repo",
+      "url": "https://heydesigner.com/2026-12-03/",
+      "summary": "What makes a great early stage designer (video), Process Journal, A design system AI can build from.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-03T07:07:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "devto:dev-to-devengers-dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-f",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+      "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+      "summary": "TL;DR Welcome back to Dev Opportunity Radar! 💙 This is a weekly series where I share...",
+      "comment": "Watch — matches ppo.",
+      "score": 79,
+      "scoreLabel": "rxn",
+      "author": "Hemapriya Kanagala",
+      "publishedAt": "2026-12-04T18:28:40Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "github-python:github-com-nebusec-artexpot",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "summary": "Honeypots that hack the hacking agent back",
+      "comment": "Watch — matches agent.",
+      "score": 804,
+      "scoreLabel": "stars",
+      "author": "NebuSec",
+      "publishedAt": "2026-11-30T23:33:35Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-sarvarbekabdupattoyev-dictator-win",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "comment": "Watch — matches agent.",
+      "score": 754,
+      "scoreLabel": "stars",
+      "author": "sarvarbekabdupattoyev",
+      "publishedAt": "2026-12-03T11:33:09Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-kasonye-browser-pilot",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "kasonye/browser-pilot",
+      "url": "https://github.com/kasonye/browser-pilot",
+      "summary": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
+      "comment": "Watch — matches agent.",
+      "score": 161,
+      "scoreLabel": "stars",
+      "author": "kasonye",
+      "publishedAt": "2026-12-02T08:55:44Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-necoz-i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exp",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "summary": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
+      "comment": "Watch — matches agent.",
+      "score": 93,
+      "scoreLabel": "rxn",
+      "author": "EffessDev",
+      "publishedAt": "2026-12-04T11:36:26Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "arxiv-cs-ro",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-lg",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-ai",
+      "error": "no items"
+    }
+  ]
+}
