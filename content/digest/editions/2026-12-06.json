@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T08:18:50.774Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:oleksgorpynich-com-blog-claude-drone",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "summary": null,
+      "comment": "Watch — matches drone.",
+      "score": 166,
+      "scoreLabel": "pts",
+      "author": "oleksg",
+      "publishedAt": "2026-12-05T23:13:03.000Z",
+      "interestHits": [
+        "drone"
+      ]
+    },
+    {
+      "id": "hn:github-com-openssh-openssh-portable-commit-fc6f265302adcbf88c5b4273e9cc9f4e5f81a",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "summary": null,
+      "comment": "Watch — matches ppo.",
+      "score": 81,
+      "scoreLabel": "pts",
+      "author": "weeha",
+      "publishedAt": "2026-12-06T05:37:18.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "hn:hatchery-build-blog-the-bitter-lesson-for-agent-memory",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 281,
+      "scoreLabel": "pts",
+      "author": "tosh",
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "techcrunch:techcrunch-com-2026-12-05-pebbles-75-ring-puts-ai-agents-at-your-fingertips",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Ivan Mehta",
+      "publishedAt": "2026-12-05T16:15:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:www-anthropic-com-news-joint-statement-cryptography",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1077,
+      "scoreLabel": "pts",
+      "author": "aghuang",
+      "publishedAt": "2026-12-05T17:22:31.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-03-foundation-mike-leblanc-loan-dispute-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-04T02:13:48.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-04-nx-s1-6037745-ai-agents-chatbots-muse-shopping",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Stephan Bisaha",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c6x208vg39yvo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Two British men freed after 18 years in Dubai prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+      "comment": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorit…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-06T07:34:17.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c6174zezjlvzo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "comment": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than on…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-06T00:57:49.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-05-nx-s1-6062432-how-warren-buffetts-fortune-quietly-fueled-",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+      "summary": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietly become a major backer of global family planning.",
+      "comment": "Warren Buffett, who died this week at 96, pledged nearly all his wealth to family foundations. One has quietl…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Scott Horsley",
+      "publishedAt": "2026-12-05T12:39:55.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-making-immersive-llm-chat-experiences-more-accessib",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Making Immersive LLM Chat Experiences More Accessible",
+      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+      "summary": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on h…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Eric Bailey)",
+      "publishedAt": "2026-11-05T13:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-design-systems-101-utm-source-rss-amp-utm-medium-feed-a",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Design Systems 101",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Therese Fessenden",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "uxcollective:uxdesign-cc-the-people-who-hold-design-systems-together-5cca9f694111-source-rss-",
+      "lane": "design",
+      "source": "UX Collective",
+      "sourceId": "uxcollective",
+      "title": "The people who hold design systems together",
+      "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+      "summary": "A discussion of the role of “glue people” in design systems Continue reading on UX Collective »",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Chris R Becker",
+      "publishedAt": "2026-12-04T12:18:47.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-03",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Designers in the repo",
+      "url": "https://heydesigner.com/2026-12-03/",
+      "summary": "What makes a great early stage designer (video), Process Journal, A design system AI can build from.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-03T07:07:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "github-python:github-com-nebusec-artexpot",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "summary": "Honeypots that hack the hacking agent back",
+      "comment": "Watch — matches agent.",
+      "score": 929,
+      "scoreLabel": "stars",
+      "author": "NebuSec",
+      "publishedAt": "2026-11-30T23:33:35Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-sarvarbekabdupattoyev-dictator-win",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "summary": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "comment": "Watch — matches agent.",
+      "score": 759,
+      "scoreLabel": "stars",
+      "author": "sarvarbekabdupattoyev",
+      "publishedAt": "2026-12-03T11:33:09Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-xuliang2024-wechat-notify-agent",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "summary": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "comment": "Watch — matches agent.",
+      "score": 506,
+      "scoreLabel": "stars",
+      "author": "xuliang2024",
+      "publishedAt": "2026-11-30T09:07:21Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-gde-why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keepi",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+      "summary": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting sta…",
+      "comment": "Watch — matches agent.",
+      "score": 16,
+      "scoreLabel": "rxn",
+      "author": "Randal L. Schwartz",
+      "publishedAt": "2026-12-05T18:13:52Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-gde-keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
+      "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj",
+      "summary": "Two users start agent work at the same time. One closes the connection. The other request continues....",
+      "comment": "Watch — matches agent.",
+      "score": 12,
+      "scoreLabel": "rxn",
+      "author": "Raju Dandigam",
+      "publishedAt": "2026-12-05T14:54:00Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "css-tricks",
+      "error": "415 Unsupported Media Type for https://css-tricks.com/feed/"
+    },
+    {
+      "sourceId": "arxiv-cs-ro",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-lg",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-ai",
+      "error": "no items"
+    }
+  ]
+}
