@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-09",
+  "fetchedAt": "2026-12-08T16:12:15.484Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "techcrunch:techcrunch-com-2026-12-08-nori-launches-an-ai-agent-to-help-families-manage-thei",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Sarah Perez",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:news-ycombinator-com-item-id-50798828",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1197,
+      "scoreLabel": "pts",
+      "author": "susam",
+      "publishedAt": "2026-12-07T18:46:09.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:news-ycombinator-com-item-id-50805617",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1022,
+      "scoreLabel": "pts",
+      "author": "throwAwayXYZ69",
+      "publishedAt": "2026-12-08T08:17:34.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-openwall-com-lists-oss-security-2026-12-07-3",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 713,
+      "scoreLabel": "pts",
+      "author": "acossta",
+      "publishedAt": "2026-12-07T21:06:26.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:discuss-hashicorp-com-t-hcsec-2026-64-security-update-regarding-hashicorp-ci-sys",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 565,
+      "scoreLabel": "pts",
+      "author": "Arqu",
+      "publishedAt": "2026-12-08T12:57:15.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-03-foundation-mike-leblanc-loan-dispute-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-04T02:13:48.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-08-amazon-kai-cenat-creator-deal-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+      "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+      "comment": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-08T15:48:48.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c699ekxd7kpzo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+      "comment": "Just 2,227 properties have had repair works completed since the government launched a remediation programme l…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-08T15:47:05.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-technology-2026-dec-08-nvidia-board-investor-lawsuit-jensen-",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Nvidia investor sues board for damage caused by rehiring Jensen Huang",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
+      "summary": "Lawsuit also alleges Huang breached fiduciary duties by concealing relationship with Alice Huang An Nvidia shareholder alleged in a lawsuit the board breached its fiduciary duties…",
+      "comment": "Lawsuit also alleges Huang breached fiduciary duties by concealing relationship with Alice Huang An Nvidia sh…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Reuters",
+      "publishedAt": "2026-12-08T15:39:33.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-business-2026-dec-08-audi-unions-carmaker-job-cuts-china-riv",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
+      "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
+      "summary": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake’ Audi has been plunged into a battle with staff unions after announci…",
+      "comment": "Volkswagen-owned carmaker says proposed job cuts are needed as its ‘economic survival and future are at stake…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Lisa O’Carroll Senior correspondent",
+      "publishedAt": "2026-12-08T15:27:35.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "uxcollective:uxdesign-cc-is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be",
+      "lane": "design",
+      "source": "UX Collective",
+      "sourceId": "uxcollective",
+      "title": "Is the way organisations think the next frontier of design?",
+      "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+      "summary": "As AI becomes a participant in how we think, perhaps some of the most exciting design opportunities lie beyond the products, services and… Continue reading on UX Collective »",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "@dalladay",
+      "publishedAt": "2026-12-08T12:13:18.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-11-making-immersive-llm-chat-experiences-more-accessib",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Making Immersive LLM Chat Experiences More Accessible",
+      "url": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
+      "summary": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on h…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Eric Bailey)",
+      "publishedAt": "2026-11-05T13:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-08",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Porsche Design System (v4)",
+      "url": "https://heydesigner.com/2026-12-08/",
+      "summary": "UI SDK, The human-centered approach designers bring to AI evals, Good writing, with or without an agent.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-08T09:11:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-08034",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "url": "https://arxiv.org/abs/2612.08034",
+      "summary": "arXiv:2612.08034v1 Announce Type: new Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the ce…",
+      "comment": "Watch — matches robot, perception, embodied.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Huayu Gu, Menghan Xia, Shaoli Huang, Wenjie Xuan, Juhua Liu, Bo Du",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "perception",
+        "embodied"
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg:arxiv-org-abs-2612-08005",
+      "lane": "tech",
+      "source": "arXiv · cs.LG",
+      "sourceId": "arxiv-cs-lg",
+      "title": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.08005",
+      "summary": "arXiv:2612.08005v1 Announce Type: new Abstract: Reinforcement learning (RL) fine-tuning has been shown to significantly improve reasoning capabilities of large language models (LL…",
+      "comment": "Watch — matches reinforcement.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Mahmoud Elgenedy",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "interestHits": [
+        "reinforcement"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-08031",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics",
+      "url": "https://arxiv.org/abs/2612.08031",
+      "summary": "arXiv:2612.08031v1 Announce Type: new Abstract: Additive manufacturing (AM) of functional devices increasingly requires the integration of complex 3D architectures, dissimilar mat…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Yuxuan Liao, Joseph McClelland, Xuran Ma, Yanliang Zhang",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-08036",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots",
+      "url": "https://arxiv.org/abs/2612.08036",
+      "summary": "arXiv:2612.08036v1 Announce Type: new Abstract: How do we evaluate robots? As robots increasingly operate alongside people, evaluating their performance requires looking beyond ta…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Andrea Tosi, Nicol\\`o Dellepiane, Luis Sebastian Caballero Fritas, Tommaso Felice Banfi",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-08040",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Distal-Stable Beam for Continuum Robots",
+      "url": "https://arxiv.org/abs/2612.08040",
+      "summary": "arXiv:2612.08040v1 Announce Type: new Abstract: Continuum robots offer compliance for interaction in constrained environments, but deformation of their compliant bodies under exte…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Ryoichi Saito, Yuya Tanaka, Yasutaka Nakashima, Motoji Yamamoto, Ayato Kanada",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    }
+  ],
+  "failures": []
+}
