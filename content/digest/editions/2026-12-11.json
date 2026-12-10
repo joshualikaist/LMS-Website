@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-11",
+  "fetchedAt": "2026-12-10T16:30:18.064Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:blog-adafruit-com-2026-12-07-raspberry-pi-5-finally-sees-suspend-to-ram-support",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "summary": null,
+      "comment": "Watch — matches ppo.",
+      "score": 128,
+      "scoreLabel": "pts",
+      "author": "ishikawa",
+      "publishedAt": "2026-12-07T17:43:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "techcrunch:techcrunch-com-2026-12-10-tesla-supercharging-veterans-raise-20m-to-power-evs-ro",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of powe…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kirsten Korosec",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "hn:hyperknot-com-blog-github-sponsors-fee-bug",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1852,
+      "scoreLabel": "pts",
+      "author": "hyperknot",
+      "publishedAt": "2026-12-10T12:11:35.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:blog-cloudflare-com-1111-withdrawal-from-belgium",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 711,
+      "scoreLabel": "pts",
+      "author": "janee",
+      "publishedAt": "2026-12-10T10:10:33.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:maccus-fr-en-theta-danish-social-network",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 541,
+      "scoreLabel": "pts",
+      "author": "qznc",
+      "publishedAt": "2026-12-10T11:14:54.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-08-nx-s1-6069289-eeoc-data-discrimination-employment",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+      "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Andrea Hsu",
+      "publishedAt": "2026-12-08T18:31:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-09-nx-s1-6049612-thousands-sleep-out-in-solidarity-with-home",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Thousands 'sleep out' in solidarity with homeless this year",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
+      "summary": "This year marks the 15th in which people sleep outside to raise money and awareness for efforts to reduce homelessness. But this year has also brought a rise in efforts to crimina…",
+      "comment": "Watch — matches lidar.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Abigail Brone",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "interestHits": [
+        "lidar"
+      ]
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-10-new-maserati-plan-includes-chinese-tie-ups-and-an-island",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+      "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+      "summary": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
+      "comment": "Maserati is planning a new Levante SUV for 2028 and a Quattroporte-inspired crossover for 2030.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-10T14:59:50.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cwy8lx3pg4k2o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "US inflation eased slightly in November due to lower petrol prices.",
+      "comment": "US inflation eased slightly in November due to lower petrol prices.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-10T14:37:50.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-10-gen-z-screen-free-gifts-holiday-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+      "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+      "summary": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday Outlook survey.",
+      "comment": "Nearly 80% of Gen Z consumers say they are drawn to nostalgic, screen-free gifts, according to PwC's Holiday…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-10T14:31:54.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "uxcollective:uxdesign-cc-is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be",
+      "lane": "design",
+      "source": "UX Collective",
+      "sourceId": "uxcollective",
+      "title": "Is the way organisations think the next frontier of design?",
+      "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+      "summary": "As AI becomes a participant in how we think, perhaps some of the most exciting design opportunities lie beyond the products, services and… Continue reading on UX Collective »",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "@dalladay",
+      "publishedAt": "2026-12-08T12:13:18.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-08",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Porsche Design System (v4)",
+      "url": "https://heydesigner.com/2026-12-08/",
+      "summary": "UI SDK, The human-centered approach designers bring to AI evals, Good writing, with or without an agent.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-08T09:11:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-13773",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.13773",
+      "summary": "arXiv:2612.13773v1 Announce Type: new Abstract: Robots must acquire physical information through contact and use it to regulate subsequent actions. Tactile measurements of geometr…",
+      "comment": "Watch — matches robot, perception, embodied.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Mohsen Kaboli",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "perception",
+        "embodied"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-13810",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "url": "https://arxiv.org/abs/2612.13810",
+      "summary": "arXiv:2612.13810v1 Announce Type: new Abstract: Autonomous robots operating continuously in open environments must organize behavior around extrinsic and intrinsic goals, deciding…",
+      "comment": "Watch — matches robot, embodied, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Weijie Zhou, Yuyang Zhang, Zibo Zhang, Chengwei Zhu, Yufei Huang, Zeyu Huang, Yuchun Guo, Haitao Lin, Minghui Wang, Yubo Dong, Kaixuan Wang, Xingyu Zhou, Mingming Yu, Lingzhu Xiang, Ling Chen, Yajuan Zhu, Yueyu Long, Yuchen Si, Zisheng Lu, He Zhang, Zhengyou Zhang",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "embodied",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-13865",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
+      "url": "https://arxiv.org/abs/2612.13865",
+      "summary": "arXiv:2612.13865v1 Announce Type: new Abstract: Real-world robot policies must operate in unseen settings and perform tasks beyond the support of their training data. While scalin…",
+      "comment": "Watch — matches robot, ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Catherine Glossop, Celine Tan, Surya Krishnapillai, Kyle Stachowicz, Sergey Levine",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "ppo"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-13848",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Agentic Progress Estimation for Robotic Tasks",
+      "url": "https://arxiv.org/abs/2612.13848",
+      "summary": "arXiv:2612.13848v1 Announce Type: new Abstract: Robot foundation models have achieved remarkable progress in robotic manipulation, yet they often do not verify whether their actio…",
+      "comment": "Watch — matches robot, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Minha Lee, Jonghoon Lee, Byungwoo Jeon, Seong Hyeon Park, Jinwoo Shin",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-13795",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Designing a Rigid-Panel Robot Mouth for Animation and Practical Effects",
+      "url": "https://arxiv.org/abs/2612.13795",
+      "summary": "arXiv:2612.13795v1 Announce Type: new Abstract: Robot characters in animation and film are often made expressive by letting their faces bend like flesh, contradicting the rigid ma…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Isabel Whelchel",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    }
+  ],
+  "failures": []
+}
