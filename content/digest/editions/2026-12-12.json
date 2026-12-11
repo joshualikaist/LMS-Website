@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-12",
+  "fetchedAt": "2026-12-11T15:53:09.858Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "techcrunch:techcrunch-com-2026-12-10-ai-agent-instinct-rolls-out-its-own-app-ahead-of-whats",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Ivan Mehta",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:trustmebrocertificateauthority-com-doc-cs-security-2026-12-10-treginaldgibbons-i",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 826,
+      "scoreLabel": "pts",
+      "author": "lxe",
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:twitter-com-echinaceous-status-2130878499208724658",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 396,
+      "scoreLabel": "pts",
+      "author": "hackthemack",
+      "publishedAt": "2026-12-11T01:58:35.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-reuters-com-world-china-deepseek-weighs-250-billion-ipo-valuation-filing-by-",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 301,
+      "scoreLabel": "pts",
+      "author": "ftchd",
+      "publishedAt": "2026-12-10T11:40:19.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:matduggan-com-whoops-we-all-relied-on-microsoft-and-got-burned-again",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 291,
+      "scoreLabel": "pts",
+      "author": "notfried",
+      "publishedAt": "2026-12-11T12:16:48.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-11-principal-401k-outage-company-notices-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "comment": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-11T15:49:38.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c3vg2qy2v857o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "comment": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middl…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-11T13:53:36.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cky97rvwd9eyo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "comment": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-11T13:47:05.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c8vg2eyxppw9o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "NHS contract with Palantir to cost three times original estimate",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+      "comment": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-11T13:44:53.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-11-why-retailers-are-turning-to-more-last-mile-delivery-com",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+      "url": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+      "summary": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get packages to doorsteps as fast as possible.",
+      "comment": "The number of last-mile delivery companies has grown as more players have entered the market in a race to get…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-11T12:00:01.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-08",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Porsche Design System (v4)",
+      "url": "https://heydesigner.com/2026-12-08/",
+      "summary": "UI SDK, The human-centered approach designers bring to AI evals, Good writing, with or without an agent.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-08T09:11:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-design-systems-101-utm-source-rss-amp-utm-medium-feed-a",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Design Systems 101",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Therese Fessenden",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ai:arxiv-org-abs-2612-15599",
+      "lane": "tech",
+      "source": "arXiv · cs.AI",
+      "sourceId": "arxiv-cs-ai",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input type…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, P. Alex Dow, Carlos Guestrin, Jennifer Wortman Vaughan, Hanna Wallach, Tatsunori Hashimoto, Solon Barocas",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-15836",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "FoosBench: A Real-Robot Adversarial Benchmark",
+      "url": "https://arxiv.org/abs/2612.15836",
+      "summary": "arXiv:2612.15836v1 Announce Type: new Abstract: Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints? We prese…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Adidev Jhunjhunwala, Lorenzo De Sanctis, Richard D. Milvenan, Teo Maayan, Matthew P So, Abhishek Kishor, Jining Yang, Carina Flaxer, Nicholas Assaderaghi, George Wang, Eytan Abramowitz, Supanart Barnsongkit, Favour Oluwanifemi Atewologun, Leo Sun, Judah Goldfeder, Hod Lipson",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-15864",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Analytic policy gradients for contact-rich loco-manipulation in soft robots",
+      "url": "https://arxiv.org/abs/2612.15864",
+      "summary": "arXiv:2612.15864v1 Announce Type: new Abstract: Analytic policy gradients are widely considered impractical for contact-rich manipulation, where contact discontinuities induce bia…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Luke Strgar, Sam Kriegman",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-15903",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato",
+      "url": "https://arxiv.org/abs/2612.15903",
+      "summary": "arXiv:2612.15903v1 Announce Type: new Abstract: Action chunking has emerged as a promising technique for robotic learning, yet it remains unclear when an action-chunking policy ca…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Minzhe Guo, Yubei Chen, Junshan Zhang",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-15907",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation",
+      "url": "https://arxiv.org/abs/2612.15907",
+      "summary": "arXiv:2612.15907v1 Announce Type: new Abstract: Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Miguel Gil-Castilla, Mrunal Sarvaiya, Guillermo Heredia, Anibal Ollero, Giuseppe Loianno",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    }
+  ],
+  "failures": []
+}
