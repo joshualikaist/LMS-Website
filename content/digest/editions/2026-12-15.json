@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-15",
+  "fetchedAt": "2026-12-14T16:58:28.219Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "techcrunch:techcrunch-com-2026-12-14-vay-is-bringing-its-remotely-driven-cars-to-robotaxi-c",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kirsten Korosec",
+      "publishedAt": "2026-12-14T16:42:43.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "hn:agentjam-com",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com/",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 14,
+      "scoreLabel": "pts",
+      "author": "4architmehta",
+      "publishedAt": "2026-12-14T15:50:47.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:news-med-miami-edu-agent-orange-exposure-higher-risk-myelodysplastic-syndromes-v",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 5,
+      "scoreLabel": "pts",
+      "author": "gmays",
+      "publishedAt": "2026-12-14T16:45:03.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:tadhglewis-dev-github-sponsors-not-paid",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1230,
+      "scoreLabel": "pts",
+      "author": "tadhglewis",
+      "publishedAt": "2026-12-14T11:52:31.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:api-docs-deepseek-com-zh-cn-updates",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1089,
+      "scoreLabel": "pts",
+      "author": "dares2573",
+      "publishedAt": "2026-12-14T12:40:17.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c63rgez27zp9o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "comment": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-14T15:57:33.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-videos-c6regrpnyv11o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Trade wars, real wars and the economics of the G20",
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "comment": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on th…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-14T15:44:55.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-14-stellantis-idle-north-american-plants-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+      "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+      "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+      "comment": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts t…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-14T15:30:36.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-14-ai-infrastructure-ceiling-jpmorgan-ma-chief-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+      "comment": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-14T14:35:08.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-ckedq7xpxql7o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "comment": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-14T12:53:07.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-random-cache",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a c…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Geoff Graham",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-08",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Porsche Design System (v4)",
+      "url": "https://heydesigner.com/2026-12-08/",
+      "summary": "UI SDK, The human-centered approach designers bring to AI evals, Good writing, with or without an agent.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-08T09:11:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-14",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Forward-deployed design as plumbing",
+      "url": "https://heydesigner.com/2026-12-14/",
+      "summary": "Evals in design systems, How to prevent drift in your design system.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-14T07:58:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-17694",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference",
+      "url": "https://arxiv.org/abs/2612.17694",
+      "summary": "arXiv:2612.17694v1 Announce Type: new Abstract: Scene graphs are a common representation of the environment for mobile robots, but the graph is usually a record that perception wr…",
+      "comment": "Watch — matches robot, perception.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Pablo Bustos, No\\'e Zapata, Pedro N\\'u\\~nez",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "perception"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-17522",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?",
+      "url": "https://arxiv.org/abs/2612.17522",
+      "summary": "arXiv:2612.17522v1 Announce Type: new Abstract: When a general-purpose model controls a robot in simulation, its score can reflect the model's decisions, the tools supplied by its…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "StarVLA Community",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-17541",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "url": "https://arxiv.org/abs/2612.17541",
+      "summary": "arXiv:2612.17541v1 Announce Type: new Abstract: A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask wh…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim, Yunsung Lee",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-17623",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "A Common Language for Robot Task Comparison: Similarity Metrics Built on Timed Automata",
+      "url": "https://arxiv.org/abs/2612.17623",
+      "summary": "arXiv:2612.17623v1 Announce Type: new Abstract: Checking a rollout against a demonstration, a simulator against the real robot, or one controller against another means comparing t…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Aditya Narendra, Grik Tadevosyan, Hugo Tadashi Kussaba, Matteo Saveriano, Fares J. Abu-Dakka, Abdalla Swikir",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-17670",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "UruBots RoboCup@Home 2027 Team Description Paper",
+      "url": "https://arxiv.org/abs/2612.17670",
+      "summary": "arXiv:2612.17670v1 Announce Type: new Abstract: This paper describes ROBBIE, the domestic service robot developed by team UruBots at the Technological University of Uruguay (UTEC)…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Pablo Moraes, M\\'onica Rodr\\'iguez, Sebasti\\'an Barcelona, Hiago Jacobs, Gabriela Flores, Santiago Fern\\'andez, Augusto Calfani, Igor Nunes, Gabriel da Silva, William Moraes, Ahilen Mazondo, Yeffrey Farias, B\\'arbara Flores, Mart\\'in Mattos, Julieta Saras\\'ua, Shency L\\'opez, Katerin Gonz\\'alez, Santiago Pereira, Andr\\'e Kelbouscas, Bruna de Vargas Guterres, Ricardo Bedin Grando",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    }
+  ],
+  "failures": []
+}
