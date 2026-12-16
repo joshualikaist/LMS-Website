@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-17",
+  "fetchedAt": "2026-12-16T15:47:29.134Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "lobsters:luke8086-dev-neonterm",
+      "lane": "trend",
+      "source": "Lobsters",
+      "sourceId": "lobsters",
+      "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+      "url": "https://luke8086.dev/neonterm/",
+      "summary": null,
+      "comment": "Watch — matches ppo.",
+      "score": 26,
+      "scoreLabel": "pts",
+      "author": "luke8086",
+      "publishedAt": "2026-12-15T11:59:09.958-06:00",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "hn:github-com-lostfnm-hotd0g",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 2397,
+      "scoreLabel": "pts",
+      "author": "edent",
+      "publishedAt": "2026-12-15T16:03:32.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:blog-comma-ai-openpilot1-0",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1021,
+      "scoreLabel": "pts",
+      "author": "aghuang",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-youtube-com-watch-v-1lka-hnxp74",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 894,
+      "scoreLabel": "pts",
+      "author": "zdw",
+      "publishedAt": "2026-12-16T00:26:59.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:krebsonsecurity-com-2026-12-ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 375,
+      "scoreLabel": "pts",
+      "author": "notfried",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cm742kd8j9qyo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "comment": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chip…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-16T14:30:12.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c91436106dleo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "comment": "The budget chain said their hotels were not suitable places to house people brought in from the streets who o…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-16T14:12:01.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-16-american-airlines-aadvantage-status-requirements-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+      "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+      "summary": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming earning year.",
+      "comment": "American Airlines customers will have to spend more to earn some frequent flyer status levels in the upcoming…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-16T14:00:01.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-15-unitedhealth-2027-financial-outlook-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "summary": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "comment": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-16T13:52:39.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c8vg2xz9lwz0o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "A family business is helping Kodak's return to the international microfilm market.",
+      "comment": "A family business is helping Kodak's return to the international microfilm market.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-16T12:39:36.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-random-cache",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a c…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Geoff Graham",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-usability-testing-101-utm-source-rss-amp-utm-medium-fee",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Usability Testing 101",
+      "url": "https://www.nngroup.com/articles/usability-testing-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "Usability testing involves watching people use a design to uncover problems and opportunities. Anyone on a product team can learn this.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Kate Moran, Maria Rosala",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-newsletter-porsche-design-system-v4",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Porsche Design System (v4)",
+      "url": "https://heydesigner.com/newsletter/porsche-design-system-v4/",
+      "summary": "Airtable’s new brand identity, AI design process, Speculative design in unreasonable times, Chat is here to stay, UI SDK, and more.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-14",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Forward-deployed design as plumbing",
+      "url": "https://heydesigner.com/2026-12-14/",
+      "summary": "Evals in design systems, How to prevent drift in your design system.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-14T07:58:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-23233",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping",
+      "url": "https://arxiv.org/abs/2612.23233",
+      "summary": "arXiv:2612.23233v1 Announce Type: new Abstract: Designing social robots predominantly means making them humanlike in appearance and behaviour, a costly shortcut that reproduces so…",
+      "comment": "Watch — matches robot, embodied.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Petra Gemeinboeck, Audrey Rochette, Steph Hutchison, Kristina Mah, Rob Saunders",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "embodied"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-23116",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing",
+      "url": "https://arxiv.org/abs/2612.23116",
+      "summary": "arXiv:2612.23116v1 Announce Type: new Abstract: The manipulation capabilities of a robot depend jointly on its gripper design and controller. Task-level performance provides limit…",
+      "comment": "Watch — matches robot, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Uksang Yoo, Anton Kourakin, Alvin Zhu, Kaiyuan Chen, Shuangyu Xie, Cael Magner, Ken Goldberg",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-23203",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities",
+      "url": "https://arxiv.org/abs/2612.23203",
+      "summary": "arXiv:2612.23203v1 Announce Type: new Abstract: Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation:…",
+      "comment": "Watch — matches embodied, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Anatoly Onishchenko, Alexander Borodin, Aleksandr I. Panov, Alexey K. Kovalev",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "interestHits": [
+        "embodied",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-23042",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound",
+      "url": "https://arxiv.org/abs/2612.23042",
+      "summary": "arXiv:2612.23042v1 Announce Type: new Abstract: Intracardiac echocardiography (ICE) guides many cardiac interventions, yet acquiring and re-acquiring diagnostic views remains tech…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Jaeyoung Huh, Young-Ho Kim, Ankur Kapoor, Puneet Sharma, Dorin Comaniciu",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-23185",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+      "url": "https://arxiv.org/abs/2612.23185",
+      "summary": "arXiv:2612.23185v1 Announce Type: new Abstract: Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots. A single third-person camera…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Weijie Shen, Yitian Liu, Zhixuan Liang, Yiming Meng, Yusen Qin, Yichao Yan, XiaoKang Yang, Feng Yang, Lei Xu, Xinping Guan, Yao Mu",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    }
+  ],
+  "failures": []
+}
