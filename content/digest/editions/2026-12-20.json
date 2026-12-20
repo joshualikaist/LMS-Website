@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-20",
+  "fetchedAt": "2026-12-20T05:44:44.782Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:news-ycombinator-com-item-id-50968353",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1287,
+      "scoreLabel": "pts",
+      "author": "f6v",
+      "publishedAt": "2026-12-19T18:29:30.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:lukasschwab-me-blog-gen-dont-pay-claude-api-rates-html",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 618,
+      "scoreLabel": "pts",
+      "author": "lukasschwab",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:quin-fyi-posts-what-code-looks-like-html",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 288,
+      "scoreLabel": "pts",
+      "author": "mwcampbell",
+      "publishedAt": "2026-12-19T14:10:05.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-theguardian-com-science-2026-dec-18-woman-hibernation-syndrome-winter",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 259,
+      "scoreLabel": "pts",
+      "author": "thunderbong",
+      "publishedAt": "2026-12-19T03:48:35.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:weirdgloop-org-blog-i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 230,
+      "scoreLabel": "pts",
+      "author": "cookmeplox",
+      "publishedAt": "2026-12-18T18:47:10.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c6vg2y7zye99o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-18T00:42:47.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-19-nx-s1-6086265-fraud-maduro-raid-bets-polymarket",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+      "comment": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classifie…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Chandelis Duster",
+      "publishedAt": "2026-12-20T00:38:41.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-19-nx-s1-6083869-where-did-nike-go-wrong-retail-analyst-matt",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
+      "summary": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
+      "comment": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spu…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Alina Selyukh",
+      "publishedAt": "2026-12-19T12:37:30.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-19-nx-s1-6081459-consumer-expert-katie-thomas-on-what-holida",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Consumer expert Katie Thomas on what holiday spending says about the economy",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy",
+      "summary": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this holiday shopping season can tell us about the state of the economy.",
+      "comment": "NPR's Alina Selyukh talks with Katie Thomas of the Kearney Consumer Institute about what spending during this…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Alina Selyukh",
+      "publishedAt": "2026-12-19T12:37:28.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-18-avengers-doomsday-reviews-opening-weekend-box-office-htm",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "comment": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breakin…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-18T17:50:23.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-newsletter-porsche-design-system-v4",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Porsche Design System (v4)",
+      "url": "https://heydesigner.com/newsletter/porsche-design-system-v4/",
+      "summary": "Airtable’s new brand identity, AI design process, Speculative design in unreasonable times, Chat is here to stay, UI SDK, and more.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-14",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Forward-deployed design as plumbing",
+      "url": "https://heydesigner.com/2026-12-14/",
+      "summary": "Evals in design systems, How to prevent drift in your design system.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-14T07:58:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-design-systems-101-utm-source-rss-amp-utm-medium-feed-a",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Design Systems 101",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Therese Fessenden",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "github-python:github-com-walidboulanouar-freefall",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "comment": "Watch — matches agent.",
+      "score": 34295,
+      "scoreLabel": "stars",
+      "author": "walidboulanouar",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-nexu-io-opentv",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agent…",
+      "comment": "Watch — matches agent.",
+      "score": 1650,
+      "scoreLabel": "stars",
+      "author": "nexu-io",
+      "publishedAt": "2026-12-14T16:35:31Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-bndrwe-bob",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "comment": "Watch — matches agent.",
+      "score": 1523,
+      "scoreLabel": "stars",
+      "author": "Bndrwe",
+      "publishedAt": "2026-12-18T20:56:48Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-cayden970207-nb3-pixel-character-craft",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down…",
+      "comment": "Watch — matches agent.",
+      "score": 1259,
+      "scoreLabel": "stars",
+      "author": "cayden970207",
+      "publishedAt": "2026-12-13T03:00:55Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-tielixir-blender-anything",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "comment": "Watch — matches agent.",
+      "score": 1115,
+      "scoreLabel": "stars",
+      "author": "TiElixir",
+      "publishedAt": "2026-12-16T12:56:18Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "css-tricks",
+      "error": "415 Unsupported Media Type for https://css-tricks.com/feed/"
+    },
+    {
+      "sourceId": "arxiv-cs-ro",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-lg",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-ai",
+      "error": "no items"
+    }
+  ]
+}
