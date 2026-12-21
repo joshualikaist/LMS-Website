@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-21T06:30:57.043Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:www-ey-com-en-gl-newsroom-2026-12-ey-study-finds-ai-is-everywhere-but-value-is-l",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 190,
+      "scoreLabel": "pts",
+      "author": "nreece",
+      "publishedAt": "2026-12-21T01:58:31.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "lobsters:words-filippo-io-yubikey-agent-pqc",
+      "lane": "trend",
+      "source": "Lobsters",
+      "sourceId": "lobsters",
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 13,
+      "scoreLabel": "pts",
+      "author": "winter",
+      "publishedAt": "2026-12-20T19:56:05.121-06:00",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:verne-sh-goodbye-anthropic",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1001,
+      "scoreLabel": "pts",
+      "author": "v_e_r_n_e",
+      "publishedAt": "2026-12-20T23:50:36.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:paul-koeck-dev-writeups-gemini-chat-titles",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 629,
+      "scoreLabel": "pts",
+      "author": "sdko",
+      "publishedAt": "2026-12-20T19:52:05.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:danclark-org-blog-anthropic-verified-ai-guardrails",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 480,
+      "scoreLabel": "pts",
+      "author": "zanek",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c35y19vlx8vpo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "comment": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-21T00:43:14.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c607441zejvjo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "comment": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-21T00:27:51.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cr3eejvq1z2jo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "comment": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema t…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-20T20:05:13.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-us-news-2026-dec-20-ai-cybersecurity-bug-bounty-hunters",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a…",
+      "comment": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Joe Marshall",
+      "publishedAt": "2026-12-20T14:00:07.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "cnbc-business:www-cnbc-com-2026-12-18-airlines-premium-seats-coach-cabins-html",
+      "lane": "economy",
+      "source": "CNBC · Business",
+      "sourceId": "cnbc-business",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "comment": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-20T13:08:38.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-newsletter-porsche-design-system-v4",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Porsche Design System (v4)",
+      "url": "https://heydesigner.com/newsletter/porsche-design-system-v4/",
+      "summary": "Airtable’s new brand identity, AI design process, Speculative design in unreasonable times, Chat is here to stay, UI SDK, and more.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-14",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Forward-deployed design as plumbing",
+      "url": "https://heydesigner.com/2026-12-14/",
+      "summary": "Evals in design systems, How to prevent drift in your design system.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-14T07:58:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-design-systems-101-utm-source-rss-amp-utm-medium-feed-a",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Design Systems 101",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Therese Fessenden",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg:arxiv-org-abs-2612-29461",
+      "lane": "tech",
+      "source": "arXiv · cs.LG",
+      "sourceId": "arxiv-cs-lg",
+      "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
+      "url": "https://arxiv.org/abs/2612.29461",
+      "summary": "arXiv:2612.29461v1 Announce Type: new Abstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially obser…",
+      "comment": "Watch — matches drone, reinforcement, ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Ibrahim Althamary, Yunes Alqudsi, Talal Alkharobi, Gamil Ahmed",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "interestHits": [
+        "drone",
+        "reinforcement",
+        "ppo"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-29497",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
+      "url": "https://arxiv.org/abs/2612.29497",
+      "summary": "arXiv:2612.29497v1 Announce Type: new Abstract: Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enabl…",
+      "comment": "Watch — matches robot, reinforcement, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Bowen Li, Ziyong Ma, Matteo Merler, Yichao Liang, Yifan Lin, Qianwei Wang, Sebastian Scherer, Ruwan Wickramarachchi, Jonathan Francis, Tom Silver",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "reinforcement",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-29622",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+      "url": "https://arxiv.org/abs/2612.29622",
+      "summary": "arXiv:2612.29622v1 Announce Type: new Abstract: Robotic manipulation requires accurate object localization in workcells whose part catalogues, camera configurations, and visual co…",
+      "comment": "Watch — matches robot, perception.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Zheng Wang, Yizhou Zhao, Bowen Wen, Wind Yuan, Nishant Sharma, Louise Huang, Gabriel James Goenawan, Zi Jian Yew, Felix Neumann, Anton Boykov",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "perception"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-29536",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Hyper-Dynamic Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.29536",
+      "summary": "arXiv:2612.29536v1 Announce Type: new Abstract: Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving thei…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Zhenyang Feng, Jimin Heo, Erik Sudderth, Unnat Jain",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-29539",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "url": "https://arxiv.org/abs/2612.29539",
+      "summary": "arXiv:2612.29539v1 Announce Type: new Abstract: Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Youssef Ghallab, Asif Hanif, Shreya Shukla, Liang Ma, Xiaodan Liang, Fakhri Karray, Ivan Laptev",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "css-tricks",
+      "error": "415 Unsupported Media Type for https://css-tricks.com/feed/"
+    }
+  ]
+}
