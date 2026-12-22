@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-22T07:06:56.932Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:commontraces-org",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 641,
+      "scoreLabel": "pts",
+      "author": "MonLiH",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:claude-ai-share-0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1691,
+      "scoreLabel": "pts",
+      "author": "ubutler",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-anthropic-com-claude-opus-5-6-and-sonnet-5-6",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1130,
+      "scoreLabel": "pts",
+      "author": "_hmj",
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:pi-dev-roam",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 778,
+      "scoreLabel": "pts",
+      "author": "warthog",
+      "publishedAt": "2026-12-21T17:05:56.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:mutable-cc-blog-deepseek-is-crushing-anthropic",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 441,
+      "scoreLabel": "pts",
+      "author": "0xbadcafebee",
+      "publishedAt": "2026-12-22T02:18:16.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-ckq66r34m9z0o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "comment": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-22T06:54:51.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c6y88941pj2vo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "comment": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-22T02:55:57.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c8n500k4694wo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "comment": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-22T00:41:08.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-21-nx-s1-6065224-merger-of-two-banks-creates-largest-black-o",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Merger of two banks creates largest Black-owned bank in the U.S.",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6065224/merger-of-two-banks-creates-largest-black-owned-bank-in-the-u-s",
+      "summary": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small businesses and underserved communities.",
+      "comment": "A recent merger created the largest Black-owned bank in the country. Officials say it will still serve small…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Leoneda Inge",
+      "publishedAt": "2026-12-22T00:05:31.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cqlymmdy7djko-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "comment": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-22T00:01:13.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-random-cache",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a c…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Geoff Graham",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-newsletter-porsche-design-system-v4",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "Porsche Design System (v4)",
+      "url": "https://heydesigner.com/newsletter/porsche-design-system-v4/",
+      "summary": "Airtable’s new brand identity, AI design process, Speculative design in unreasonable times, Chat is here to stay, UI SDK, and more.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "nngroup:www-nngroup-com-articles-design-systems-101-utm-source-rss-amp-utm-medium-feed-a",
+      "lane": "design",
+      "source": "Nielsen Norman Group",
+      "sourceId": "nngroup",
+      "title": "Design Systems 101",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication",
+      "summary": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Therese Fessenden",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": null,
+      "comment": "Watch — matches isaac, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "interestHits": [
+        "isaac",
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-walidboulanouar-freefall",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "comment": "Watch — matches agent.",
+      "score": 39009,
+      "scoreLabel": "stars",
+      "author": "walidboulanouar",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-bndrwe-bob",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "summary": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "comment": "Watch — matches agent.",
+      "score": 2898,
+      "scoreLabel": "stars",
+      "author": "Bndrwe",
+      "publishedAt": "2026-12-18T20:56:48Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-tielixir-blender-anything",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "comment": "Watch — matches agent.",
+      "score": 1889,
+      "scoreLabel": "stars",
+      "author": "TiElixir",
+      "publishedAt": "2026-12-16T12:56:18Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-xuliang2024-lowb",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent…",
+      "comment": "Watch — matches agent.",
+      "score": 918,
+      "scoreLabel": "stars",
+      "author": "xuliang2024",
+      "publishedAt": "2026-12-16T14:46:24Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "arxiv-cs-ro",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-lg",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-ai",
+      "error": "no items"
+    }
+  ]
+}
