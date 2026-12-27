@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-27",
+  "fetchedAt": "2026-12-27T06:40:53.777Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "techcrunch:techcrunch-com-2026-12-24-in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship ove…",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Amanda Silberling",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:news-ycombinator-com-item-id-51061881",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1568,
+      "scoreLabel": "pts",
+      "author": "thelamer",
+      "publishedAt": "2026-12-26T15:10:46.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:epoch-ai-data-insights-laptop-open-models-eci-gap",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 938,
+      "scoreLabel": "pts",
+      "author": "ksec",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-michiganmedicine-org-health-lab-pill-designed-remove-radioactive-metals-well",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 300,
+      "scoreLabel": "pts",
+      "author": "geox",
+      "publishedAt": "2026-12-26T00:31:37.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-media-mit-edu-projects-non-overlapping-floral-patterns-overview",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 172,
+      "scoreLabel": "pts",
+      "author": "ndr",
+      "publishedAt": "2026-12-26T20:01:22.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-sections-planet-money-2026-12-22-g-s1-160433-ai-made-2026-stranger-t",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest…",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Greg Rosalsky",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cvy00939y8ydo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "comment": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-26T18:08:04.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c35y19vlx8vpo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "comment": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-26T09:50:53.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-technology-2026-dec-26-western-public-opinion-towards-ai-def",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial i…",
+      "comment": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Wester…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Jon Henley",
+      "publishedAt": "2026-12-26T08:08:11.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-business-2026-dec-26-ai-crash-el-nino-threats-global-economy",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed u…",
+      "comment": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The g…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Heather Stewart Economics editor",
+      "publishedAt": "2026-12-26T08:00:16.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-random-cache",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a c…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Geoff Graham",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-25",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "The most insane portfolio of 2026 (video)",
+      "url": "https://heydesigner.com/2026-12-25/",
+      "summary": "Design system foundations for the AI era, The archaeology of agents, We are entering the software singularity.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-25T12:22:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-22",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "How I'm teaching AI to design like me",
+      "url": "https://heydesigner.com/2026-12-22/",
+      "summary": "AI can’t see (yet), Designing a navigation in the browser, One folder of plain markdown files for every AI tool I use.",
+      "comment": "Watch — matches navigation.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-22T08:05:00.000Z",
+      "interestHits": [
+        "navigation"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": null,
+      "comment": "Watch — matches isaac, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "interestHits": [
+        "isaac",
+        "agent"
+      ]
+    },
+    {
+      "id": "github-python:github-com-pingdotgg-t3os",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "comment": "Watch — matches agent.",
+      "score": 1430,
+      "scoreLabel": "stars",
+      "author": "pingdotgg",
+      "publishedAt": "2026-12-21T09:14:37Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-atharvamhaske-viral-hook-launch",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "atharvamhaske/viral-hook-launch",
+      "url": "https://github.com/atharvamhaske/viral-hook-launch",
+      "summary": "Agent skill: one website link in, a 7 second viral-style launch video out. Reads your logo, colour, fonts and screenshots, renders with Remotion.",
+      "comment": "Watch — matches agent.",
+      "score": 285,
+      "scoreLabel": "stars",
+      "author": "atharvamhaske",
+      "publishedAt": "2026-12-23T12:31:26Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-dannwaneri-my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-reveal",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "My SEO agent got 23 out of 24 title counts wrong. Sentry revealed it. Code fixed it.",
+      "url": "https://dev.to/dannwaneri/my-seo-agent-got-23-out-of-24-title-counts-wrong-sentry-revealed-it-code-fixed-it-1h27",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge. Notes for the...",
+      "comment": "Watch — matches agent.",
+      "score": 30,
+      "scoreLabel": "rxn",
+      "author": "Daniel Nwaneri",
+      "publishedAt": "2026-12-26T06:40:48Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-qwen4-harness-adapters",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "arxiv-cs-ro",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-lg",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-ai",
+      "error": "no items"
+    }
+  ]
+}
