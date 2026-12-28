@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-28T07:31:19.221Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:joshstrange-com-2026-12-27-pulling-up-the-ladder-locking-down-the-future",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1366,
+      "scoreLabel": "pts",
+      "author": "joshstrange",
+      "publishedAt": "2026-12-27T15:02:38.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:twitter-com-addyosmani-status-2137276318526148657",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 997,
+      "scoreLabel": "pts",
+      "author": "stefan_",
+      "publishedAt": "2026-12-28T02:32:15.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:chunkofcoal-com-posts-gpu-json",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "https://chunkofcoal.com/posts/gpu-json/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 547,
+      "scoreLabel": "pts",
+      "author": "matthewmatthew",
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:axxzywastaken-github-io-aurora-feed",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 403,
+      "scoreLabel": "pts",
+      "author": "cwaffles",
+      "publishedAt": "2026-12-28T00:56:44.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-historians-org-perspectives-article-how-writing-leads-to-thinking-february-2",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 226,
+      "scoreLabel": "pts",
+      "author": "pavel_lishin",
+      "publishedAt": "2026-12-28T02:59:06.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-sections-planet-money-2026-12-22-g-s1-160433-ai-made-2026-stranger-t",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+      "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest…",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Greg Rosalsky",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cr4ggw79p2qvo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "comment": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to m…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-28T07:07:03.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c6wyy9080x2mo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "comment": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-28T03:37:58.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cj5y1z6kzzxro-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "comment": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this t…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-28T00:45:30.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-c3qjjvvqk0zqo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "comment": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-27T19:16:26.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-random-cache",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a c…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Geoff Graham",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-25",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "The most insane portfolio of 2026 (video)",
+      "url": "https://heydesigner.com/2026-12-25/",
+      "summary": "Design system foundations for the AI era, The archaeology of agents, We are entering the software singularity.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-25T12:22:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-22",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "How I'm teaching AI to design like me",
+      "url": "https://heydesigner.com/2026-12-22/",
+      "summary": "AI can’t see (yet), Designing a navigation in the browser, One folder of plain markdown files for every AI tool I use.",
+      "comment": "Watch — matches navigation.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-22T08:05:00.000Z",
+      "interestHits": [
+        "navigation"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": null,
+      "comment": "Watch — matches isaac, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "interestHits": [
+        "isaac",
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-thethirdcup-devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
+      "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
+      "summary": "Yet, I am pretty sure DEV.to has far more bots (at least, you come across bots more often). I was...",
+      "comment": "Watch — matches robot.",
+      "score": 79,
+      "scoreLabel": "rxn",
+      "author": "EffessDev",
+      "publishedAt": "2026-12-27T16:05:00Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "github-python:github-com-pingdotgg-t3os",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "comment": "Watch — matches agent.",
+      "score": 1670,
+      "scoreLabel": "stars",
+      "author": "pingdotgg",
+      "publishedAt": "2026-12-21T09:14:37Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-atharvamhaske-viral-hook-launch",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "atharvamhaske/viral-hook-launch",
+      "url": "https://github.com/atharvamhaske/viral-hook-launch",
+      "summary": "Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol",
+      "comment": "Watch — matches agent.",
+      "score": 371,
+      "scoreLabel": "stars",
+      "author": "atharvamhaske",
+      "publishedAt": "2026-12-23T12:31:26Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-sherwinvishesh-bungee",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "sherwinvishesh/bungee",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "comment": "Watch — matches agent.",
+      "score": 334,
+      "scoreLabel": "stars",
+      "author": "sherwinvishesh",
+      "publishedAt": "2026-12-23T04:07:08Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "arxiv-cs-ro",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-lg",
+      "error": "no items"
+    },
+    {
+      "sourceId": "arxiv-cs-ai",
+      "error": "no items"
+    }
+  ]
+}
