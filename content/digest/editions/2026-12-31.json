@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31T07:29:04.561Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:github-com-xraymemory-shrooms-md",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 509,
+      "scoreLabel": "pts",
+      "author": "idempotent_",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:ladybird-org-posts-windows-alpha",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 1080,
+      "scoreLabel": "pts",
+      "author": "frabjoused",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-jonathanlhuang-com-llms",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 939,
+      "scoreLabel": "pts",
+      "author": "jonathanhuang",
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:csrc-nist-gov-projects-crypto-transitions",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 513,
+      "scoreLabel": "pts",
+      "author": "jacobedawson",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:chuck-is-usb-c",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 395,
+      "scoreLabel": "pts",
+      "author": "speckx",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-29-nx-s1-6093904-trump-presidential-library-foundation-donat",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+      "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got an…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Rachel Treisman",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cr622xg3x9z9o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "comment": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about natio…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-31T07:20:23.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cm933gg8dwl2o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "comment": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-31T01:52:39.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cwz0kze7zxjmo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "comment": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-31T00:07:05.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-business-2026-dec-30-federal-reserve-us-interest-rates-infla",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-…",
+      "comment": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point r…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Reuters",
+      "publishedAt": "2026-12-30T21:20:02.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-random-cache",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a c…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Geoff Graham",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-25",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "The most insane portfolio of 2026 (video)",
+      "url": "https://heydesigner.com/2026-12-25/",
+      "summary": "Design system foundations for the AI era, The archaeology of agents, We are entering the software singularity.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-25T12:22:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-22",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "How I'm teaching AI to design like me",
+      "url": "https://heydesigner.com/2026-12-22/",
+      "summary": "AI can’t see (yet), Designing a navigation in the browser, One folder of plain markdown files for every AI tool I use.",
+      "comment": "Watch — matches navigation.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-22T08:05:00.000Z",
+      "interestHits": [
+        "navigation"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": null,
+      "comment": "Watch — matches isaac, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "interestHits": [
+        "isaac",
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-gde-a-clean-mlflow-preview-can-still-hide-the-original-input-921",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "A Clean MLflow Preview Can Still Hide the Original Input",
+      "url": "https://dev.to/gde/a-clean-mlflow-preview-can-still-hide-the-original-input-921",
+      "summary": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
+      "comment": "Watch — matches ppo.",
+      "score": 13,
+      "scoreLabel": "rxn",
+      "author": "Raju Dandigam",
+      "publishedAt": "2026-12-30T14:56:00Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg:arxiv-org-abs-2612-47325",
+      "lane": "tech",
+      "source": "arXiv · cs.LG",
+      "sourceId": "arxiv-cs-lg",
+      "title": "SUTRA: Sound Upstream Trajectories Reinforce Accuracy",
+      "url": "https://arxiv.org/abs/2612.47325",
+      "summary": "arXiv:2612.47325v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) improves sampling efficiency, but how outcome supervision improves mathematic…",
+      "comment": "Watch — matches reinforcement.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Soumadeep Saha, Krish Sharma, Nicholas Asher",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "interestHits": [
+        "reinforcement"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-47391",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Pain as a Common Interface Between Failure Models and Robot Policies",
+      "url": "https://arxiv.org/abs/2612.47391",
+      "summary": "arXiv:2612.47391v1 Announce Type: new Abstract: The joints of robots fail in many ways: motors overheat, gears wear, cracks grow. Today a robot is prepared for each of these failu…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Andrey Morozov",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-47421",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery",
+      "url": "https://arxiv.org/abs/2612.47421",
+      "summary": "arXiv:2612.47421v1 Announce Type: new Abstract: A foothold that appears stable may sink or slide only when a legged robot transfers weight onto it. The robot may remain upright ye…",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Hao Zhang, Yuping Yan, Yitian Hong, Luying Feng, Tianhong Wang, Fengqi Dai, Wei Chen, Yaochu Jin",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    }
+  ],
+  "failures": []
+}
