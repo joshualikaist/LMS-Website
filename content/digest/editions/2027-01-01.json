@@ -1,0 +1,338 @@
+{
+  "date": "2027-01-01",
+  "fetchedAt": "2027-01-01T07:43:32.432Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "hn:github-com-davidbellamy-claude-sift-beacon-evidence",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 851,
+      "scoreLabel": "pts",
+      "author": "saaaaaam",
+      "publishedAt": "2026-12-31T16:22:24.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:river-ai-river-1-base",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 792,
+      "scoreLabel": "pts",
+      "author": "jasondavies",
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:thelastshelf-org",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 318,
+      "scoreLabel": "pts",
+      "author": "rzk",
+      "publishedAt": "2026-12-31T19:19:02.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-youtube-com-watch-v-qdqxwax1sqg",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 90,
+      "scoreLabel": "pts",
+      "author": "holler",
+      "publishedAt": "2026-12-31T19:00:02.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-henrikkarlsson-xyz-p-boredom",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 82,
+      "scoreLabel": "pts",
+      "author": "saikatsg",
+      "publishedAt": "2026-12-31T18:36:08.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-29-nx-s1-6093904-trump-presidential-library-foundation-donat",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+      "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got an…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Rachel Treisman",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-31-nx-s1-6085750-2026-year-in-ai",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "John Ruwitch",
+      "publishedAt": "2026-12-31T17:31:03.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cxr556j571y1o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "comment": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behi…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2027-01-01T04:10:27.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "guardian-business:www-theguardian-com-world-2026-dec-31-trump-raises-tariffs-canadian-cars-auto-pa",
+      "lane": "economy",
+      "source": "The Guardian · Business",
+      "sourceId": "guardian-business",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles…",
+      "comment": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imp…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Reuters",
+      "publishedAt": "2026-12-31T23:20:27.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-31-nx-s1-6069851-us-canada-auto-tariffs-35-percent",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "comment": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Willa Rubin",
+      "publishedAt": "2026-12-31T22:50:49.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-random-cache",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a c…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Geoff Graham",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-25",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "The most insane portfolio of 2026 (video)",
+      "url": "https://heydesigner.com/2026-12-25/",
+      "summary": "Design system foundations for the AI era, The archaeology of agents, We are entering the software singularity.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-25T12:22:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-22",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "How I'm teaching AI to design like me",
+      "url": "https://heydesigner.com/2026-12-22/",
+      "summary": "AI can’t see (yet), Designing a navigation in the browser, One folder of plain markdown files for every AI tool I use.",
+      "comment": "Watch — matches navigation.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-22T08:05:00.000Z",
+      "interestHits": [
+        "navigation"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-49425",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+      "url": "https://arxiv.org/abs/2612.49425",
+      "summary": "arXiv:2612.49425v1 Announce Type: new Abstract: Vision-language-action (VLA) models are gaining increasing attention in aerial robotics. In existing approaches, these models can i…",
+      "comment": "Watch — matches quadrot, robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Zakaria Lemhaouri",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "interestHits": [
+        "quadrot",
+        "robot"
+      ]
+    },
+    {
+      "id": "devto:dev-to-gde-when-should-a-local-agent-test-write-mlflow-feedback-18kc",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "When Should a Local Agent Test Write MLflow Feedback?",
+      "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc",
+      "summary": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
+      "comment": "Watch — matches ppo, agent.",
+      "score": 12,
+      "scoreLabel": "rxn",
+      "author": "Raju Dandigam",
+      "publishedAt": "2026-12-31T15:14:00Z",
+      "interestHits": [
+        "ppo",
+        "agent"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": null,
+      "comment": "Watch — matches isaac, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "interestHits": [
+        "isaac",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-ro:arxiv-org-abs-2612-49170",
+      "lane": "tech",
+      "source": "arXiv · cs.RO",
+      "sourceId": "arxiv-cs-ro",
+      "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+      "url": "https://arxiv.org/abs/2612.49170",
+      "summary": "arXiv:2612.49170v1 Announce Type: new Abstract: Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promis…",
+      "comment": "Watch — matches robot, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Pengchong Qiao, Kehan Li, Zesen Cheng, Minghao Zhu, Kun Xiang, Bohan Hou, Xin Li, Siteng Huang, Minghua Zeng, Min Fu, Yaxi Zhao, Siheng Li, Chengju Liu, Jianfei Yang, Deli Zhao, Mingxiu Chen",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "interestHits": [
+        "robot",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg:arxiv-org-abs-2612-49334",
+      "lane": "tech",
+      "source": "arXiv · cs.LG",
+      "sourceId": "arxiv-cs-lg",
+      "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+      "url": "https://arxiv.org/abs/2612.49334",
+      "summary": "arXiv:2612.49334v1 Announce Type: new Abstract: Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applica…",
+      "comment": "Watch — matches reinforcement.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Arbel Haiman, Ido Glanz, Matan Weksler",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "interestHits": [
+        "reinforcement"
+      ]
+    }
+  ],
+  "failures": []
+}
