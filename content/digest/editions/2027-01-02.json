@@ -1,0 +1,345 @@
+{
+  "date": "2027-01-02",
+  "fetchedAt": "2027-01-02T07:16:35.101Z",
+  "timezone": "Asia/Seoul",
+  "items": [
+    {
+      "id": "techcrunch:techcrunch-com-2027-01-01-spacs-are-back-and-robot-makers-are-lining-up-to-use-t",
+      "lane": "trend",
+      "source": "TechCrunch",
+      "sourceId": "techcrunch",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "comment": "Watch — matches robot.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tim Fernholz",
+      "publishedAt": "2027-01-01T17:00:00.000Z",
+      "interestHits": [
+        "robot"
+      ]
+    },
+    {
+      "id": "lobsters:lucumr-pocoo-org-2027-1-1-agents-dont-hallucinate",
+      "lane": "trend",
+      "source": "Lobsters",
+      "sourceId": "lobsters",
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "summary": null,
+      "comment": "Watch — matches agent.",
+      "score": 68,
+      "scoreLabel": "pts",
+      "author": "mitsuhiko",
+      "publishedAt": "2027-01-01T09:22:21.831-06:00",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "hn:microsoft-github-io-trellis-3",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 773,
+      "scoreLabel": "pts",
+      "author": "lasajar",
+      "publishedAt": "2027-01-01T17:06:58.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:news-ycombinator-com-item-id-51147014",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 472,
+      "scoreLabel": "pts",
+      "author": "newswangerd",
+      "publishedAt": "2027-01-01T14:12:19.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "hn:www-nytimes-com-2027-01-01-us-stewart-brand-dead-html",
+      "lane": "trend",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "summary": null,
+      "comment": "From Hacker News.",
+      "score": 390,
+      "scoreLabel": "pts",
+      "author": "loganfrederick",
+      "publishedAt": "2027-01-02T02:42:33.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-29-nx-s1-6093904-trump-presidential-library-foundation-donat",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+      "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got an…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Rachel Treisman",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "npr-business:www-npr-org-2026-12-31-nx-s1-6085750-2026-year-in-ai",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "comment": "Watch — matches agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "John Ruwitch",
+      "publishedAt": "2026-12-31T17:31:03.000Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cmlyy8yv9z7yo-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "comment": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2027-01-01T10:43:50.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "npr-business:www-npr-org-2027-01-01-nx-s1-6060149-how-is-ai-adoption-impacting-jobs",
+      "lane": "economy",
+      "source": "NPR Business",
+      "sourceId": "npr-business",
+      "title": "How is AI adoption impacting jobs?",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
+      "summary": "Adoption of AI hasn't led to a lot of job losses yet, only a slowdown in hiring for younger workers. Still, uncertainty about the future is driving a lot of anxiety.",
+      "comment": "Adoption of AI hasn't led to a lot of job losses yet, only a slowdown in hiring for younger workers. Still, u…",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Andrea Hsu",
+      "publishedAt": "2027-01-01T09:12:44.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "bbc-business:www-bbc-co-uk-news-articles-cxr556j571y1o-at-medium-rss-amp-at-campaign-rss",
+      "lane": "economy",
+      "source": "BBC Business",
+      "sourceId": "bbc-business",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "comment": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behi…",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2027-01-01T04:10:27.000Z",
+      "interestHits": []
+    },
+    {
+      "id": "css-tricks:css-tricks-com-css-random-cache",
+      "lane": "design",
+      "source": "CSS-Tricks",
+      "sourceId": "css-tricks",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a c…",
+      "comment": "Watch — matches ppo.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Geoff Graham",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "interestHits": [
+        "ppo"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-25",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "The most insane portfolio of 2026 (video)",
+      "url": "https://heydesigner.com/2026-12-25/",
+      "summary": "Design system foundations for the AI era, The archaeology of agents, We are entering the software singularity.",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-25T12:22:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-how-make-design-system-documentation-ai-ready",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and w…",
+      "comment": "Watch — matches design system, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Luke Murphy)",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "interestHits": [
+        "design system",
+        "agent"
+      ]
+    },
+    {
+      "id": "heydesigner:heydesigner-com-2026-12-22",
+      "lane": "design",
+      "source": "Hey Designer",
+      "sourceId": "heydesigner",
+      "title": "How I'm teaching AI to design like me",
+      "url": "https://heydesigner.com/2026-12-22/",
+      "summary": "AI can’t see (yet), Designing a navigation in the browser, One folder of plain markdown files for every AI tool I use.",
+      "comment": "Watch — matches navigation.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Tamas Sari",
+      "publishedAt": "2026-12-22T08:05:00.000Z",
+      "interestHits": [
+        "navigation"
+      ]
+    },
+    {
+      "id": "smashing:smashingmagazine-com-2026-12-maturing-design-systems-pre-release",
+      "lane": "design",
+      "source": "Smashing Magazine",
+      "sourceId": "smashing",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stab…",
+      "comment": "Watch — matches design system.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "hello@smashingmagazine.com (Cosima Mielke)",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "interestHits": [
+        "design system"
+      ]
+    },
+    {
+      "id": "hf-blog:huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+      "lane": "tech",
+      "source": "Hugging Face Blog",
+      "sourceId": "hf-blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "summary": null,
+      "comment": "Watch — matches isaac, agent.",
+      "score": null,
+      "scoreLabel": null,
+      "author": null,
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "interestHits": [
+        "isaac",
+        "agent"
+      ]
+    },
+    {
+      "id": "devto:dev-to-amananandrai-pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-f",
+      "lane": "tech",
+      "source": "Dev.to",
+      "sourceId": "devto",
+      "title": "Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories",
+      "url": "https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl",
+      "summary": "This is part of the Pip the Robot series. Pip has already learned to remember, to settle arguments...",
+      "comment": "Watch — matches robot, agent.",
+      "score": 20,
+      "scoreLabel": "rxn",
+      "author": "amananandrai",
+      "publishedAt": "2027-01-01T13:52:32Z",
+      "interestHits": [
+        "robot",
+        "agent"
+      ]
+    },
+    {
+      "id": "arxiv-cs-lg:arxiv-org-abs-2612-49334",
+      "lane": "tech",
+      "source": "arXiv · cs.LG",
+      "sourceId": "arxiv-cs-lg",
+      "title": "Every App Is a Gym? Reward Design for Real-World LLM Applications",
+      "url": "https://arxiv.org/abs/2612.49334",
+      "summary": "arXiv:2612.49334v1 Announce Type: new Abstract: Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applica…",
+      "comment": "Watch — matches reinforcement.",
+      "score": null,
+      "scoreLabel": null,
+      "author": "Arbel Haiman, Ido Glanz, Matan Weksler",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "interestHits": [
+        "reinforcement"
+      ]
+    },
+    {
+      "id": "github-python:github-com-deadinternetstudios-wet-pixels",
+      "lane": "tech",
+      "source": "GitHub · Python",
+      "sourceId": "github-python",
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "comment": "Watch — matches agent.",
+      "score": 5545,
+      "scoreLabel": "stars",
+      "author": "DeadInternetStudios",
+      "publishedAt": "2026-12-30T17:21:59Z",
+      "interestHits": [
+        "agent"
+      ]
+    },
+    {
+      "id": "github-typescript:github-com-andrew-babo-gflow4ai",
+      "lane": "tech",
+      "source": "GitHub · TypeScript",
+      "sourceId": "github-typescript",
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google…",
+      "comment": "Watch — matches agent.",
+      "score": 2180,
+      "scoreLabel": "stars",
+      "author": "andrew-babo",
+      "publishedAt": "2026-12-29T09:47:29Z",
+      "interestHits": [
+        "agent"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "sourceId": "arxiv-cs-ro",
+      "error": "no items"
+    }
+  ]
+}
